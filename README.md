@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24691872.svg)](https://doi.org/10.5281/zenodo.24691872)
 <img width="1080" height="565" alt="Main_Banner_AMD_ACT3--02--10-_voxzvl8qes9og2rlse35sxez" src="https://github.com/user-attachments/assets/1171c414-4c7c-4506-942f-afd7e21438f2" />
 
 # 🛡️ Ascon-Guard AI: Autonomous Cryptanalysis, Hardware-Accelerated Verification & Resilient Multi-Agent Orchestration for NIST SP 800-232 Ascon-128 in Rural Bihar Medical IoT
